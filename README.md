@@ -1,7 +1,5 @@
 # MDP Arduino Robot Controller
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-
 This repository contains the Arduino-based robot controller for the **CZ3004 Multidisciplinary Design Project (MDP)** from 2020, Group 20. The project implements an autonomous robot capable of navigating a maze environment using sensor feedback and PID-controlled motor movement.
 
 ## Project Overview
